@@ -1,6 +1,4 @@
-console.log('*******************');
-
-document.addEventListener("DOMContentLoaded", () => {
+window.doWork = () => {
     console.log('!!!!!!!!@@@@@@@');
     
     let scriptTag = document.getElementById("__NEXT_DATA__");
@@ -9,4 +7,4 @@ document.addEventListener("DOMContentLoaded", () => {
     let content = jsonObj.props.pageProps.data.post.content;
     let contentString = content.toString();
     document.writeln(contentString);
-});
+};
