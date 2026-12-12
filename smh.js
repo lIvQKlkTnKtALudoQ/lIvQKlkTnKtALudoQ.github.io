@@ -1,3 +1,5 @@
+// for https://www.smh.com.au/*
+
 document.addEventListener("DOMContentLoaded", () => {
   window.setTimeout(
       function(){
