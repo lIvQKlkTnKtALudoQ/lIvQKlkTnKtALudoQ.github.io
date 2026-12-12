@@ -1,3 +1,5 @@
+// for https://www.illawarramercury.com.au/story/*
+
 const hiddenDivs = document.getElementsByClassName('hidden paywall-content');
 
 let clones = [];
