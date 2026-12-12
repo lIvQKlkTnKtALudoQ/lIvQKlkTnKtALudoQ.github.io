@@ -1,6 +1,6 @@
-const doWork = () => {
-    console.log('!!!!!!!!@@@@@@@');
-    
+console.log('^^^^^^^^^^^^^^^^^^^^^^^^^^^^');
+
+const doWork = window.doWork = () => {    
     let scriptTag = document.getElementById("__NEXT_DATA__");
     let jsonString = scriptTag.text;
     let jsonObj = JSON.parse(jsonString);
