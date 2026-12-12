@@ -1,4 +1,4 @@
-export function doWork() {
+window.doWork = function() {
 	let scriptTag = document.getElementById("__NEXT_DATA__");
 	console.log('scriptTag', scriptTag);
 
