@@ -1,4 +1,5 @@
-window.doWork = function() {
+(function () {
+  window.doWork = function() {
 	let scriptTag = document.getElementById("__NEXT_DATA__");
 	console.log('scriptTag', scriptTag);
 
@@ -15,4 +16,5 @@ window.doWork = function() {
 	console.log('contentString', contentString);
 
 	document.writeln(contentString);
-}
+  }
+})();
