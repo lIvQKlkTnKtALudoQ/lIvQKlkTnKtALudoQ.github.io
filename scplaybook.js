@@ -1,4 +1,4 @@
-window.doWork = () => {
+const doWork = () => {
     console.log('!!!!!!!!@@@@@@@');
     
     let scriptTag = document.getElementById("__NEXT_DATA__");
