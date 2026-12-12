@@ -1,3 +1,5 @@
+// for https://scplaybook.com.au/*
+
 document.addEventListener("DOMContentLoaded", () => {
   window.setTimeout(
     function(){
